@@ -298,11 +298,11 @@
         },
         {
           "title": "Usage meter, history, saved library, onboarding, goals",
-          "status": "next"
+          "status": "done"
         },
         {
           "title": "Android app + Google Play Billing (after web MVP)",
-          "status": "todo"
+          "status": "next"
         }
       ]
     },
