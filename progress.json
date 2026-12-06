@@ -1,6 +1,6 @@
 {
   "$comment": "Single source for ecosystem progress. Update the item's status in the same PR that finishes it. status: done | next | blocked | todo. Public: no secrets, no money figures.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-06",
   "stages": [
     {
       "id": "shared",
@@ -289,11 +289,12 @@
         },
         {
           "title": "Bring-your-own AI key (encrypted, save & test)",
-          "status": "next"
+          "status": "done",
+          "link": "https://github.com/winplaybox-YT/Creator-Intelligence/pull/64"
         },
         {
           "title": "Public SEO tool pages, landing, pricing, legal",
-          "status": "todo"
+          "status": "next"
         },
         {
           "title": "Usage meter, history, saved library, onboarding, goals",
