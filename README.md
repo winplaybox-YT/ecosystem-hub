@@ -19,6 +19,7 @@ Control room for the Winplaybox video ecosystem. Public: holds no secrets and no
 | `style-*` | private | One visual style each, e.g. [style-neon-arcade](https://github.com/winplaybox-YT/style-neon-arcade) |
 | [video-actions](https://github.com/winplaybox-YT/video-actions) | public | Runs checks for private repos; `private-package` action for installs |
 | `channel-*` | public | One channel each: config, content, schedule, publish |
+| [yt-spectrum-pipeline](https://github.com/winplaybox-YT/yt-spectrum-pipeline) | public | YouTube URL/channel → audio-spectrum video → any channel (`repurpose.yml`, manual) |
 
 ## Audit
 

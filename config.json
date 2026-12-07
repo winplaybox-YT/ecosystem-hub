@@ -29,13 +29,19 @@
       "name": "YT_CLIENT_SECRET_JSON",
       "purpose": "Google OAuth client for the main GCP project (YouTube upload)",
       "required": "live",
-      "repos": "channels"
+      "repos": "channels",
+      "alsoRepos": [
+        "winplaybox-YT/yt-spectrum-pipeline"
+      ]
     },
     {
       "name": "GEMINI_API_KEY",
       "purpose": "Scripts, art and Gemini TTS",
       "required": "shadow",
-      "repos": "channels"
+      "repos": "channels",
+      "alsoRepos": [
+        "winplaybox-YT/yt-spectrum-pipeline"
+      ]
     },
     {
       "name": "HF_TOKEN",
@@ -387,7 +393,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-alltrainreels"
+        "winplaybox-YT/channel-alltrainreels",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -395,7 +402,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-alltrainreels"
+        "winplaybox-YT/channel-alltrainreels",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -403,7 +411,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-bachke-dikhao"
+        "winplaybox-YT/channel-bachke-dikhao",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -411,7 +420,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-bachke-dikhao"
+        "winplaybox-YT/channel-bachke-dikhao",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -427,7 +437,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-chakra-puzzle"
+        "winplaybox-YT/channel-chakra-puzzle",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -435,7 +446,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-kaun-hoon-main"
+        "winplaybox-YT/channel-kaun-hoon-main",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -443,7 +455,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-kaun-hoon-main"
+        "winplaybox-YT/channel-kaun-hoon-main",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -451,7 +464,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-dimaag-lock"
+        "winplaybox-YT/channel-dimaag-lock",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -459,7 +473,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-dimaag-lock"
+        "winplaybox-YT/channel-dimaag-lock",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -468,7 +483,8 @@
       "required": "live",
       "repos": [
         "winplaybox-YT/channel-dharm-sankat",
-        "winplaybox-YT/channel-epicbharatsaga"
+        "winplaybox-YT/channel-epicbharatsaga",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -477,7 +493,8 @@
       "required": "live",
       "repos": [
         "winplaybox-YT/channel-dharm-sankat",
-        "winplaybox-YT/channel-epicbharatsaga"
+        "winplaybox-YT/channel-epicbharatsaga",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -485,7 +502,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-indian-horror-tapes"
+        "winplaybox-YT/channel-indian-horror-tapes",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -493,7 +511,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-indian-horror-tapes"
+        "winplaybox-YT/channel-indian-horror-tapes",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -501,7 +520,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-kaali-peeli-chase"
+        "winplaybox-YT/channel-kaali-peeli-chase",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -509,7 +529,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-jasoos-bhai"
+        "winplaybox-YT/channel-jasoos-bhai",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -517,7 +538,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-jasoos-bhai"
+        "winplaybox-YT/channel-jasoos-bhai",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -525,7 +547,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -533,7 +556,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -541,7 +565,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -549,7 +574,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -557,7 +583,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -565,7 +592,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -573,7 +601,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -581,7 +610,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -589,7 +619,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -597,7 +628,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -605,7 +637,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -613,7 +646,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -621,7 +655,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -629,7 +664,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -637,7 +673,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -645,7 +682,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -653,7 +691,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -661,7 +700,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -669,7 +709,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -677,7 +718,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -685,7 +727,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -693,7 +736,8 @@
       "purpose": "YouTube OAuth client for this channel's GCP project",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-mindnest-tales"
+        "winplaybox-YT/channel-mindnest-tales",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -701,7 +745,8 @@
       "purpose": "YouTube refresh token",
       "required": "live",
       "repos": [
-        "winplaybox-YT/channel-unpaper"
+        "winplaybox-YT/channel-unpaper",
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -710,6 +755,14 @@
       "required": "live",
       "repos": [
         "winplaybox-YT/channel-versus-split"
+      ]
+    },
+    {
+      "name": "OVD_WORKER_KEY",
+      "purpose": "X-Worker-Key for the OVD worker (MP3 extraction) in yt-spectrum-pipeline repurpose.yml",
+      "required": "shadow",
+      "repos": [
+        "winplaybox-YT/yt-spectrum-pipeline"
       ]
     },
     {
@@ -1148,6 +1201,15 @@
       "required": "shadow",
       "repos": "channels",
       "default": "openai/gpt-4o-mini"
+    },
+    {
+      "name": "OVD_WORKER_URL",
+      "purpose": "OVD worker base URL for yt-spectrum-pipeline",
+      "required": "shadow",
+      "repos": [
+        "winplaybox-YT/yt-spectrum-pipeline"
+      ],
+      "default": "https://worker.winplaybox.in"
     }
   ],
   "replaced": {
@@ -1160,10 +1222,8 @@
       "AWS_ACCESS_KEY_ID",
       "AWS_REGION",
       "AWS_SECRET_ACCESS_KEY",
-      "OVD_WORKER_KEY",
       "YOUTUBE_COOKIES_B64",
-      "BOT_PUBLIC_URL",
-      "OVD_WORKER_URL"
+      "BOT_PUBLIC_URL"
     ],
     "why": "Telegram bot / downloader infra in Winplaybox/Remotion, not part of video publishing"
   }

@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { lintConfig, diffLive, isRequired } from "../scripts/config-audit.mjs";
+import { lintConfig, diffLive, isRequired, consumers } from "../scripts/config-audit.mjs";
 
 const read = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const registry = read("registry.json");
@@ -76,4 +76,12 @@ test("live diff: missing, unmanaged, unshared and repo-level drift", () => {
 test("a clean org passes", () => {
   const org = { secrets: { PRIV: { visibility: "all" }, GEMINI: { visibility: "all" } }, variables: { PUBLISH_MODE: { visibility: "all" } } };
   assert.deepEqual(diffLive(cfg, reg, org, { "o/channel-a": { secrets: [], variables: [] } }), []);
+});
+
+test("alsoRepos adds repos to a group and must name known repos", () => {
+  const e = { name: "GEMINI", purpose: "p", required: "shadow", repos: "channels", alsoRepos: ["o/video-actions"] };
+  assert.deepEqual(consumers(e, reg), ["o/channel-a", "o/channel-b", "o/video-actions"]);
+  assert.equal(isRequired(e, reg), true);
+  const bad = { ...cfg, secrets: [...cfg.secrets, { ...e, name: "X", alsoRepos: ["o/nope"] }] };
+  assert.ok(lintConfig(bad, reg).includes("secret X: unknown repo o/nope"));
 });

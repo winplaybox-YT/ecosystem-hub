@@ -6,11 +6,15 @@ import { publicRepos } from "./audit.mjs";
 const ACTIVE = { now: () => true, shadow: (s) => s !== "legacy", live: (s) => s === "live" || s === "migrated" };
 const NAME = /^[A-Z][A-Z0-9_]*$/;
 
-/** Consumer repos of one manifest entry. */
+/** Consumer repos of one manifest entry: `repos` ("public" | "channels" | [repo]) plus optional `alsoRepos` [repo]. */
 export function consumers(entry, registry) {
-  if (entry.repos === "public") return publicRepos(registry);
-  if (entry.repos === "channels") return [...new Set(registry.channels.map((c) => c.repo))];
-  return entry.repos;
+  const base =
+    entry.repos === "public"
+      ? publicRepos(registry)
+      : entry.repos === "channels"
+        ? registry.channels.map((c) => c.repo)
+        : entry.repos;
+  return [...new Set([...base, ...(entry.alsoRepos ?? [])])];
 }
 
 /** True when some consumer repo has reached the entry's `required` stage. Shared repos count as always active. */
@@ -36,7 +40,9 @@ export function lintConfig(config, registry) {
     if (!(e.required in ACTIVE)) out.push(`${kind} ${e.name}: unknown required "${e.required}"`);
     if (kind === "secret" && "value" in e) out.push(`secret ${e.name}: has a value in a public file`);
     if (!["public", "channels"].includes(e.repos) && !(Array.isArray(e.repos) && e.repos.length)) out.push(`${kind} ${e.name}: bad repos`);
-    for (const r of Array.isArray(e.repos) ? e.repos : []) if (!known.has(r)) out.push(`${kind} ${e.name}: unknown repo ${r}`);
+    if ("alsoRepos" in e && !Array.isArray(e.alsoRepos)) out.push(`${kind} ${e.name}: bad alsoRepos`);
+    for (const r of [...(Array.isArray(e.repos) ? e.repos : []), ...(Array.isArray(e.alsoRepos) ? e.alsoRepos : [])])
+      if (!known.has(r)) out.push(`${kind} ${e.name}: unknown repo ${r}`);
   }
   for (const n of config.notMigrated?.names ?? []) if (seen.has(n)) out.push(`${n}: both managed and notMigrated`);
   for (const c of registry.channels) {
