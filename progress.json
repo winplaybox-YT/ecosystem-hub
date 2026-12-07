@@ -1,6 +1,6 @@
 {
   "$comment": "Single source for ecosystem progress. Update the item's status in the same PR that finishes it. status: done | next | blocked | todo. Public: no secrets, no money figures.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "stages": [
     {
       "id": "shared",
@@ -188,8 +188,8 @@
           "status": "next"
         },
         {
-          "title": "Chakra gate: upload + live switch",
-          "status": "todo"
+          "title": "Chakra gate: upload code (dry by default)",
+          "status": "next"
         },
         {
           "title": "Repos for the other 27 channel entries (from template)",

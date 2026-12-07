@@ -68,7 +68,7 @@
       "repo": "winplaybox-YT/channel-chakra-puzzle",
       "style": "style-neon-arcade",
       "wave": 0,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "ChakraPuzzle",
         "startDate": "2026-11-08",
