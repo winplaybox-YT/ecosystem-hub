@@ -29,13 +29,19 @@
       "name": "YT_CLIENT_SECRET_JSON",
       "purpose": "Google OAuth client for the main GCP project (YouTube upload)",
       "required": "live",
-      "repos": "channels"
+      "repos": "channels",
+      "alsoRepos": [
+        "winplaybox-YT/yt-spectrum-pipeline"
+      ]
     },
     {
       "name": "GEMINI_API_KEY",
       "purpose": "Scripts, art and Gemini TTS",
       "required": "shadow",
-      "repos": "channels"
+      "repos": "channels",
+      "alsoRepos": [
+        "winplaybox-YT/yt-spectrum-pipeline"
+      ]
     },
     {
       "name": "HF_TOKEN",
