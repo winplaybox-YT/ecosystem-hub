@@ -1,6 +1,6 @@
 {
   "$comment": "Single source for ecosystem progress. Update the item's status in the same PR that finishes it. status: done | next | blocked | todo. Public: no secrets, no money figures.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "stages": [
     {
       "id": "shared",
@@ -58,17 +58,17 @@
         {
           "id": "dryrun",
           "title": "7-day dry run",
-          "status": "next"
+          "status": "done"
         },
         {
           "id": "ledger",
           "title": "Shared ledger",
-          "status": "todo"
+          "status": "done"
         },
         {
           "id": "switch",
           "title": "Upload + switch",
-          "status": "todo"
+          "status": "next"
         }
       ]
     },
