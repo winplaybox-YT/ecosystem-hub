@@ -1,6 +1,6 @@
 {
   "$comment": "Single source for ecosystem progress. Update the item's status in the same PR that finishes it. status: done | next | blocked | todo. Public: no secrets, no money figures.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "stages": [
     {
       "id": "shared",
@@ -68,7 +68,7 @@
         {
           "id": "switch",
           "title": "Upload + switch",
-          "status": "next"
+          "status": "done"
         }
       ]
     },
