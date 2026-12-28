@@ -91,7 +91,7 @@
       "repo": "winplaybox-YT/channel-kaali-peeli-chase",
       "style": "style-neon-arcade",
       "wave": 1,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "KaaliPeeliChase",
         "startDate": "2026-11-08",
@@ -114,7 +114,7 @@
       "repo": "winplaybox-YT/channel-epicbharatsaga",
       "style": "style-divine-painted",
       "wave": 2,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSaga",
         "startDate": "2026-11-10",
@@ -135,7 +135,7 @@
       "repo": "winplaybox-YT/channel-chakra-puzzle",
       "style": "style-neon-arcade",
       "wave": 0,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "ChakraMarathon",
         "startDate": "2026-11-11",
@@ -156,7 +156,7 @@
       "repo": "winplaybox-YT/channel-dharm-sankat",
       "style": "style-divine-painted",
       "wave": 2,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSaga",
         "startDate": "2026-11-16",
@@ -177,7 +177,7 @@
       "repo": "winplaybox-YT/channel-dharm-sankat",
       "style": "style-divine-painted",
       "wave": 2,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSagaLong",
         "startDate": "2026-11-22",
@@ -198,7 +198,7 @@
       "repo": "winplaybox-YT/channel-kaun-hoon-main",
       "style": "style-divine-painted",
       "wave": 3,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSaga",
         "startDate": "2026-11-17",
@@ -219,7 +219,7 @@
       "repo": "winplaybox-YT/channel-epicbharatsaga",
       "style": "style-divine-painted",
       "wave": 2,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSagaLong",
         "startDate": "2026-11-15",
@@ -240,7 +240,7 @@
       "repo": "winplaybox-YT/channel-kaali-peeli-chase",
       "style": "style-neon-arcade",
       "wave": 1,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "KpcChampionship",
         "startDate": "2026-11-12",
@@ -261,7 +261,7 @@
       "repo": "winplaybox-YT/channel-jasoos-bhai",
       "style": "style-neon-arcade",
       "wave": 1,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "LiarLineup",
         "startDate": "2026-11-12",
@@ -284,7 +284,7 @@
       "repo": "winplaybox-YT/channel-dimaag-lock",
       "style": "style-neon-arcade",
       "wave": 1,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "CodeLock",
         "startDate": "2026-11-10",
@@ -306,7 +306,7 @@
       "repo": "winplaybox-YT/channel-alltrainreels",
       "style": "style-rail-doc",
       "wave": 3,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSaga",
         "startDate": "2026-11-18",
@@ -327,7 +327,7 @@
       "repo": "winplaybox-YT/channel-indian-horror-tapes",
       "style": "style-vhs-tapes",
       "wave": 3,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSaga",
         "startDate": "2026-11-18",
@@ -348,7 +348,7 @@
       "repo": "winplaybox-YT/channel-bachke-dikhao",
       "style": "style-stickman-survival",
       "wave": 5,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "EpicBharatSaga",
         "startDate": "2099-01-01",
@@ -369,7 +369,7 @@
       "repo": "winplaybox-YT/channel-unpaper",
       "style": "style-kinetic-explainer",
       "wave": 5,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "UnpaperShort",
         "startDate": "2099-01-01",
@@ -391,7 +391,7 @@
       "repo": "winplaybox-YT/channel-breaking-desk",
       "style": "style-kinetic-explainer",
       "wave": 5,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "BreakingDesk",
         "startDate": "2099-01-01",
@@ -435,7 +435,7 @@
       "repo": "winplaybox-YT/channel-ai-free-hindi",
       "style": "style-kinetic-explainer",
       "wave": 5,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "AiToolShort",
         "startDate": "2099-01-01",
@@ -456,7 +456,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
@@ -477,7 +477,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
@@ -498,7 +498,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
@@ -519,7 +519,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
@@ -540,7 +540,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
@@ -561,7 +561,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
@@ -582,7 +582,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
@@ -666,7 +666,7 @@
       "repo": "winplaybox-YT/channel-mindnest-tales",
       "style": "style-storybook",
       "wave": 4,
-      "status": "legacy",
+      "status": "shadow",
       "legacy": {
         "composition": "MindNestEpisodeV2",
         "startDate": "2026-11-18",
