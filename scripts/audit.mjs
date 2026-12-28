@@ -11,6 +11,21 @@ const usesSecrets = (text, wf) =>
   Object.values(wf?.jobs ?? {}).some((j) => j?.secrets === "inherit");
 const PRIVATE_PATHS = /(^|\/)(node_modules|\.private|bundle|build|dist)(\/|$)/;
 
+export async function fetchText(url, { token, fetchImpl = fetch, tries = 3, delayMs = 1000 } = {}) {
+  let lastError;
+  for (let attempt = 1; attempt <= tries; attempt++) {
+    try {
+      const response = await fetchImpl(url, token ? { headers: { Authorization: `Bearer ${token}` } } : {});
+      if (response.ok) return await response.text();
+      lastError = new Error(`HTTP ${response.status} for ${url}`);
+    } catch (error) {
+      lastError = error instanceof Error ? error : new Error(String(error));
+    }
+    if (attempt < tries) await new Promise((resolve) => setTimeout(resolve, delayMs * attempt));
+  }
+  throw lastError ?? new Error(`Could not fetch ${url}`);
+}
+
 function triggers(on) {
   if (typeof on === "string") return [on];
   if (Array.isArray(on)) return on;
@@ -87,7 +102,15 @@ async function main() {
     const dir = await gh(`repos/${repo}/contents/.github/workflows?ref=${meta.default_branch}`);
     const files = (dir ?? []).filter((f) => /\.ya?ml$/.test(f.name));
     for (const f of files) {
-      const text = await (await fetch(f.download_url)).text();
+      let text;
+      try {
+        text = await fetchText(f.download_url, { token: process.env.GITHUB_TOKEN });
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        console.log(`✗ ${repo}/${f.path}: could not fetch (${message})`);
+        bad++;
+        continue;
+      }
       const findings = lintWorkflow(text);
       for (const x of findings) console.log(`✗ ${repo}/${f.path}: ${x}`);
       bad += findings.length;
