@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { lintWorkflow, publicRepos } from "../scripts/audit.mjs";
+import { fetchText, lintWorkflow, publicRepos } from "../scripts/audit.mjs";
 
 const ok = `on:\n  schedule: [{cron: "0 * * * *"}]\n  workflow_dispatch:\npermissions: {contents: read}\njobs:\n  a:\n    runs-on: ubuntu-latest\n    steps:\n      - run: echo \${{ secrets.YT_TOKEN }}\n`;
 
@@ -32,6 +32,49 @@ test("this repo's own workflows pass", () => {
   for (const f of fs.readdirSync(".github/workflows")) {
     assert.deepEqual(lintWorkflow(fs.readFileSync(`.github/workflows/${f}`, "utf8")), [], f);
   }
+});
+
+test("fetchText retries a network failure and succeeds on the second try", async () => {
+  let calls = 0;
+  const text = await fetchText("https://example.test/workflow.yml", {
+    fetchImpl: async () => {
+      calls++;
+      if (calls === 1) throw new Error("connection reset");
+      return { ok: true, text: async () => "on: workflow_dispatch" };
+    },
+    delayMs: 0,
+  });
+  assert.equal(text, "on: workflow_dispatch");
+  assert.equal(calls, 2);
+});
+
+test("fetchText retries HTTP failures and includes the last status when exhausted", async () => {
+  let calls = 0;
+  const url = "https://example.test/workflow.yml";
+  await assert.rejects(
+    fetchText(url, {
+      fetchImpl: async () => {
+        calls++;
+        return { ok: false, status: 503 };
+      },
+      delayMs: 0,
+    }),
+    { message: `HTTP 503 for ${url}` },
+  );
+  assert.equal(calls, 3);
+});
+
+test("fetchText sends the supplied bearer token", async () => {
+  let headers;
+  await fetchText("https://example.test/workflow.yml", {
+    token: "test-token",
+    fetchImpl: async (_url, options) => {
+      headers = options.headers;
+      return { ok: true, text: async () => "workflow" };
+    },
+    delayMs: 0,
+  });
+  assert.deepEqual(headers, { Authorization: "Bearer test-token" });
 });
 
 test("registry lists every channel once, in a known style, and only public repos are audited", () => {
